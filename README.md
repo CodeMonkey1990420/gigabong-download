@@ -32,13 +32,20 @@ ein Mitspieler auf, indem er kurz neben ihm stehen bleibt.
 |---|---|
 | W A S D, Maus | laufen, umsehen |
 | Leertaste | springen; am Boden liegend: Zuschauer-Ansicht wechseln |
-| Strg links | rutschen (bergab wird man schneller) |
+| Strg links | ducken; aus dem Lauf, beim Aufkommen und auf Rampen: rutschen |
 | E | Truhe, Klangschale, Glocke, Stimmgabel, Weltengong, Tor benutzen |
 | 1 / 2 / 3, R | Verbesserung wählen, neu mischen |
 | Mittlere Maustaste | Stelle für Mitspieler markieren |
 | M, Tab, Esc | Karte, eigene Werte, Pause |
 
 Alle Tasten lassen sich in den Einstellungen ändern. Die Waffen greifen von selbst an.
+
+## Schneller werden
+
+- **Bunny Hop:** loslaufen, springen und beim Aufkommen ducken (Strg). Du rutschst ein paar Meter und wirst schneller. Spring aus dem
+  Rutscher gleich wieder ab: So behältst du das Tempo, und jeder weitere Hüpfer legt etwas drauf.
+- **Klangrampen:** Duck dich oben auf den Brettern, dann rutschst du hinunter und wirst noch schneller als beim Hüpfen. Über die kurzen
+  Schanzen hebst du mit Schwung ab.
 
 ## Inhalt
 
