@@ -1,6 +1,6 @@
 # GigaBong – Download
 
-Ein 3D-Horden-Survival im Comic-Look für 1–4 Spieler. Über der Welt hängt der GigaBong, ein riesiger, lebender Gong. Jedes Mal,
+Ein düsteres 3D-Horden-Survival für 1–4 Spieler. Über der Welt hängt der GigaBong, ein riesiger, lebender Gong. Jedes Mal,
 wenn er schlägt, wachen neue Horden auf. 20 schräge Helden ziehen los, um ihn zum Schweigen zu bringen.
 
 ## Herunterladen
