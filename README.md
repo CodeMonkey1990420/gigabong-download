@@ -23,7 +23,8 @@ Nur für Windows (64 Bit). Ältere Versionen: [Releases](https://github.com/Code
 - **Mitspieler:** „Online-Koop“ → Code eintippen → „Mit Code beitreten“.
 
 Keine Portfreigabe nötig, alle brauchen dieselbe Version. Im Heimnetz geht es auch ohne Online-Dienst über „Direkt öffnen“
-und die Adresse des Gastgebers. Erfahrung ist gemeinsam, Münzen hat jeder in der eigenen Kasse. Wer am Boden liegt, dem hilft
+und die Adresse des Gastgebers. Alle Belohnungen sind für jeden im Team gleich: Erfahrung, Münzen, Artefakte,
+Aufgaben und Klangsplitter, egal wer mehr besiegt oder öfter umfällt. Wer am Boden liegt, dem hilft
 ein Mitspieler auf, indem er kurz neben ihm stehen bleibt.
 
 ## Steuerung
@@ -33,12 +34,14 @@ ein Mitspieler auf, indem er kurz neben ihm stehen bleibt.
 | W A S D, Maus | laufen, umsehen |
 | Leertaste | springen; am Boden liegend: Zuschauer-Ansicht wechseln |
 | Strg links | ducken; aus dem Lauf, beim Aufkommen und auf Rampen: rutschen |
-| E | Truhe, Klangschale, Glocke, Stimmgabel, Weltengong, Tor benutzen |
+| E | Truhe, Händler, Klangschale, Glocke, Stimmgabel, Weltengong, Tor benutzen |
 | 1 / 2 / 3, R | Verbesserung wählen, neu mischen |
 | Mittlere Maustaste | Stelle für Mitspieler markieren |
-| M, Tab, Esc | Karte, eigene Werte, Pause |
+| M, Tab, Esc | Karte, Schaden je Fähigkeit und eigene Werte, Pause |
 
-Alle Tasten lassen sich in den Einstellungen ändern. Die Waffen greifen von selbst an.
+Alle Tasten lassen sich in den Einstellungen ändern. Die Waffen greifen von selbst an. Sind dir die Zauber zu bunt: Unter „Grafik“
+macht der Regler „Sichtbarkeit der Effekte“ sie durchsichtiger oder blendet sie ganz aus. Alle Artefakte und Begriffe erklärt das
+**Lexikon** im Hauptmenü.
 
 ## Schneller werden
 
@@ -49,7 +52,7 @@ Alle Tasten lassen sich in den Einstellungen ändern. Die Waffen greifen von sel
 
 ## Inhalt
 
-20 Helden mit eigener Startwaffe, 20 Waffen, 28 Gegenstände, 20 Glücksbringer, 32 Aufgaben, 3 Welten mit jedes Mal neu erzeugten
-Karten, 4 Bosse, 3 Schwierigkeitsgrade, Endlosmodus, Koop für 1–4 Spieler.
+20 Helden mit eigener Startwaffe, 20 Waffen, 28 Artefakte, 20 Glücksbringer, 32 Aufgaben, 3 Welten mit jedes Mal neu erzeugten
+Karten, 4 Bosse, fahrende Händler, 3 Schwierigkeitsgrade, Endlosmodus, Koop für 1–4 Spieler.
 
 Ein eigenständiges Spiel. Fremde Modelle, Klänge und Musik: CC0. Schriften: SIL Open Font License. Liste in `QUELLEN.md` in der Zip-Datei.
