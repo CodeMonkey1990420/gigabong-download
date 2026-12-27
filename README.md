@@ -37,7 +37,7 @@ ein Mitspieler auf, indem er kurz neben ihm stehen bleibt.
 | E | Truhe, Händler, Klangschale, Glocke, Stimmgabel, Weltengong, Tor benutzen |
 | 1 / 2 / 3, R | Verbesserung wählen, neu mischen |
 | Mittlere Maustaste | Stelle für Mitspieler markieren |
-| M, Tab, Esc | Karte, Schaden je Fähigkeit und eigene Werte, Pause |
+| M, Tab, Esc | Karte, Schaden je Fähigkeit und eigene Werte, Pause mit Einstellungen (Tab und Esc auch bei der Kartenwahl) |
 
 Alle Tasten lassen sich in den Einstellungen ändern. Die Waffen greifen von selbst an. Sind dir die Zauber zu bunt: Unter „Grafik“
 macht der Regler „Sichtbarkeit der Effekte“ sie durchsichtiger oder blendet sie ganz aus. Alle Artefakte und Begriffe erklärt das
@@ -52,7 +52,8 @@ macht der Regler „Sichtbarkeit der Effekte“ sie durchsichtiger oder blendet 
 
 ## Inhalt
 
-20 Helden mit eigener Startwaffe, 20 Waffen, 28 Artefakte, 20 Glücksbringer, 32 Aufgaben, 3 Welten mit jedes Mal neu erzeugten
-Karten, 4 Bosse, fahrende Händler, 3 Schwierigkeitsgrade, Endlosmodus, Koop für 1–4 Spieler.
+20 Helden mit eigener Startwaffe, 20 Waffen, 48 Artefakte, 20 Glücksbringer, 38 Aufgaben, 6 Welten mit jedes Mal neu erzeugten
+Karten, 7 Bosse, fahrende Händler, 3 Schwierigkeitsgrade, Zugabe ohne Ende, Koop für 1–4 Spieler. Welche Artefakte und Waffen im Lauf
+auftauchen, legst du selbst fest.
 
 Ein eigenständiges Spiel. Fremde Modelle, Klänge und Musik: CC0. Schriften: SIL Open Font License. Liste in `QUELLEN.md` in der Zip-Datei.
