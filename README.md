@@ -52,7 +52,7 @@ macht der Regler „Sichtbarkeit der Effekte“ sie durchsichtiger oder blendet 
 
 ## Inhalt
 
-20 Helden mit eigener Startwaffe, 20 Waffen, 49 Artefakte, 20 Glücksbringer, 38 Aufgaben, 6 Welten mit jedes Mal neu erzeugten
+20 Helden mit eigener Startwaffe, 20 Waffen, 50 Artefakte, 20 Glücksbringer, 38 Aufgaben, 6 Welten mit jedes Mal neu erzeugten
 Karten, 7 Bosse, fahrende Händler, 3 Schwierigkeitsgrade, Zugabe ohne Ende, Koop für 1–4 Spieler. Welche Artefakte und Waffen im Lauf
 auftauchen, legst du selbst fest.
 
